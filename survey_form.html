@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+</head>
+
+<body>
+    <h1 id="title">freeCodeCamp Survey Form</h1>
+    <p id="description">Thank you for taking the time to help us improve the platform</p>
+    <form id="survey-form">
+        <label id="name-label">Name</label>
+        <input id="name" type="text" placeholder="Enter your name" required>
+        <br><br>
+        <label for="Email" id="email-label">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" required>
+        <br><br>
+        <label id="number-label">Age (optional)</label>
+        <input id="number" type="number" min="1" max="100" placeholder="Age" required>
+        <br><br>
+        <label for="dropdown">Which option best describes your current role?</label>
+        <select id="dropdown">
+            <option disabled selected hidden>Select an option</option>
+            <option>Student</option>
+            <option>Full time job</option>
+            <option>Full time learner</option>
+            <option>Prefer not to say</option>
+            <option>Other</option>
+        </select><br><br>
+        <p>Would you recommend freeCodeCamp to anyone?</p>
+        <input type="radio" name="rating" value="value">
+        <label>Definetely</label>
+        <input type="radio" name="rating" value="value" value="value">
+        <label>Maybe</label>
+        <input type="radio" name="rating" value="value">
+        <label>Not sure</label><br>
+        <p>What is your favorite feature of freeCodeCamp?</p>
+        <select id="dropdwon">
+            <option disabled selected hidden>Select an option</option>
+            <option>Challenges</option>
+            <option>Projects</option>
+            <option>Community</option>
+            <option>Code</option>
+            <option>Other</option>
+        </select><br><br>
+        <p>What would like to see improved? (Check all that apply)</p>
+        <input type="checkbox" value="check">
+        <label>Front-end projects</label>
+        <input type="checkbox" value="check">
+        <label>Back-end projects</label>
+        <input type="checkbox" value="check">
+        <label>Data visualization</label>
+        <input type="checkbox" value="check">
+        <label>Challenges</label>
+        <input type="checkbox" value="check">
+        <label>Open source community</label>
+        <input type="checkbox" value="check">
+        <label>Gitter help rooms</label>
+        <input type="checkbox" value="check">
+        <label>Videos</label>
+        <input type="checkbox" value="check">
+        <label>City meetups</label>
+        <input type="checkbox" value="check">
+        <label>Wiki</label>
+        <input type="checkbox" value="check">
+        <label>Forum</label>
+        <input type="checkbox" value="check">
+        <label>Addition courses</label>
+        <br><br>
+        <textarea rows="4" cols="50">Enter your comment here....</textarea><br>
+        <button id="submit">Submit</button>
+    </form>
+</body>
+
+</html>
